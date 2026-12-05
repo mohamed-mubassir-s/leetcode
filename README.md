@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0268-missing-number) |
+| [0771-jewels-and-stones](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0771-jewels-and-stones) |
 ## Two Pointers
 |  |
 | ------- |
@@ -38,4 +39,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1929-concatenation-of-array) |
+## String
+|  |
+| ------- |
+| [0771-jewels-and-stones](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0771-jewels-and-stones) |
 <!---LeetCode Topics End-->
