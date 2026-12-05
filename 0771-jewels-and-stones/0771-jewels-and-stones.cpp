@@ -4,11 +4,11 @@ public:
     int numJewelsInStones(string jewels, string stones) 
     {
         int count=0;
-        for(char stone : stones)
+        for(char s : stones)
         {
-            for(char jewel : jewels)
+            for(char j : jewels)
             {
-                if(stone == jewel)
+                if(s == j)
                 {
                     count++;
                 }
