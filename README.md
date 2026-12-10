@@ -5,12 +5,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0007-reverse-integer) |
+| [0066-plus-one](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0268-missing-number) |
 | [1512-number-of-good-pairs](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Array
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0001-two-sum) |
+| [0066-plus-one](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0283-move-zeroes) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
