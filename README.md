@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -41,10 +42,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0389-find-the-difference) |
 ## Sorting
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0389-find-the-difference) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Simulation
 |  |
@@ -53,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1108-defanging-an-ip-address) |
 ## Matrix
