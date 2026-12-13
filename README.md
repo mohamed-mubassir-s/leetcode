@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0066-plus-one) |
+| [0258-add-digits](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0268-missing-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1512-number-of-good-pairs](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0258-add-digits) |
 | [1929-concatenation-of-array](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1929-concatenation-of-array) |
 ## String
 |  |
@@ -75,4 +77,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1732-find-the-highest-altitude](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1732-find-the-highest-altitude) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
