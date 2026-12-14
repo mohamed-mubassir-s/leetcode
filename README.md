@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0268-missing-number) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
@@ -87,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0231-power-of-two) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
