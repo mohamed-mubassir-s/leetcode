@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0058-length-of-last-word) |
 | [0389-find-the-difference](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1108-defanging-an-ip-address) |
