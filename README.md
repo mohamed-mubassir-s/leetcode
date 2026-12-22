@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1929-concatenation-of-array](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1929-concatenation-of-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/mohamed-mubassir-s/leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
+| [3028-ant-on-the-boundary](https://github.com/mohamed-mubassir-s/leetcode/tree/master/3028-ant-on-the-boundary) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/mohamed-mubassir-s/leetcode/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 ## Hash Table
 |  |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0258-add-digits) |
 | [1929-concatenation-of-array](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1929-concatenation-of-array) |
+| [3028-ant-on-the-boundary](https://github.com/mohamed-mubassir-s/leetcode/tree/master/3028-ant-on-the-boundary) |
 ## String
 |  |
 | ------- |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1732-find-the-highest-altitude](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1732-find-the-highest-altitude) |
+| [3028-ant-on-the-boundary](https://github.com/mohamed-mubassir-s/leetcode/tree/master/3028-ant-on-the-boundary) |
 ## Number Theory
 |  |
 | ------- |
