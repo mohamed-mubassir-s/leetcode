@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1929-concatenation-of-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mohamed-mubassir-s/leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/mohamed-mubassir-s/leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2951-find-the-peaks](https://github.com/mohamed-mubassir-s/leetcode/tree/master/2951-find-the-peaks) |
 | [3028-ant-on-the-boundary](https://github.com/mohamed-mubassir-s/leetcode/tree/master/3028-ant-on-the-boundary) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/mohamed-mubassir-s/leetcode/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 ## Hash Table
@@ -106,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0069-sqrtx) |
+## Enumeration
+|  |
+| ------- |
+| [2951-find-the-peaks](https://github.com/mohamed-mubassir-s/leetcode/tree/master/2951-find-the-peaks) |
 <!---LeetCode Topics End-->
