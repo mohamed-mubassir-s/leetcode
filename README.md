@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mohamed-mubassir-s/leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/mohamed-mubassir-s/leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2951-find-the-peaks](https://github.com/mohamed-mubassir-s/leetcode/tree/master/2951-find-the-peaks) |
+| [2960-count-tested-devices-after-test-operations](https://github.com/mohamed-mubassir-s/leetcode/tree/master/2960-count-tested-devices-after-test-operations) |
 | [3028-ant-on-the-boundary](https://github.com/mohamed-mubassir-s/leetcode/tree/master/3028-ant-on-the-boundary) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/mohamed-mubassir-s/leetcode/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/mohamed-mubassir-s/leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0258-add-digits) |
 | [1929-concatenation-of-array](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1929-concatenation-of-array) |
+| [2960-count-tested-devices-after-test-operations](https://github.com/mohamed-mubassir-s/leetcode/tree/master/2960-count-tested-devices-after-test-operations) |
 | [3028-ant-on-the-boundary](https://github.com/mohamed-mubassir-s/leetcode/tree/master/3028-ant-on-the-boundary) |
 ## String
 |  |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1512-number-of-good-pairs) |
+| [2960-count-tested-devices-after-test-operations](https://github.com/mohamed-mubassir-s/leetcode/tree/master/2960-count-tested-devices-after-test-operations) |
 ## Counting Sort
 |  |
 | ------- |
