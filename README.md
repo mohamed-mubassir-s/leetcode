@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0283-move-zeroes) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [1512-number-of-good-pairs](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1732-find-the-highest-altitude) |
