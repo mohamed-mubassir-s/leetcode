@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/mohamed-mubassir-s/leetcode/tree/master/0283-move-zeroes) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [1512-number-of-good-pairs](https://github.com/mohamed-mubassir-s/leetcode/tree/master/1512-number-of-good-pairs) |
